@@ -229,49 +229,8 @@ export default function About() {
         </div>
       </section>
 
-      {/* Expertise */}
-      <section className="border-y border-slate-200 bg-white">
-        <div className="mx-auto max-w-7xl px-5 py-20 sm:px-8 lg:px-10 lg:py-24">
-          <div className="max-w-2xl">
-            <p className="text-sm font-bold uppercase tracking-[0.2em] text-teal-700">
-              Areas of focus
-            </p>
-            <h2 className="mt-4 text-3xl font-bold tracking-tight text-slate-950 sm:text-4xl">
-              Where my interests meet my work
-            </h2>
-            <p className="mt-4 leading-7 text-slate-600">
-              Four connected areas shape my professional development and
-              the contributions I hope to make.
-            </p>
-          </div>
-
-          <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
-            {expertise.map((item) => {
-              const Icon = item.icon;
-
-              return (
-                <article
-                  key={item.title}
-                  className="group rounded-2xl border border-slate-200 bg-slate-50 p-6 transition duration-300 hover:-translate-y-1 hover:border-teal-300 hover:bg-white hover:shadow-xl hover:shadow-slate-900/5"
-                >
-                  <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-teal-100 text-teal-800 transition group-hover:bg-teal-700 group-hover:text-white">
-                    <Icon size={23} />
-                  </div>
-                  <h3 className="mt-5 text-lg font-bold text-slate-950">
-                    {item.title}
-                  </h3>
-                  <p className="mt-3 text-sm leading-7 text-slate-600">
-                    {item.description}
-                  </p>
-                </article>
-              );
-            })}
-          </div>
-        </div>
-      </section>
-
       {/* Education and journey */}
-      <section className="mx-auto max-w-7xl px-5 py-20 sm:px-8 lg:px-10 lg:py-24">
+      <section className="mx-auto max-w-7xl px-5 py-20 sm:px-8 lg:px-10 lg:py-24 bg-white">
         <div className="grid gap-14 lg:grid-cols-2 lg:gap-20">
           <div>
             <p className="text-sm font-bold uppercase tracking-[0.2em] text-teal-700">
@@ -368,6 +327,48 @@ export default function About() {
           </div>
         </div>
       </section>
+
+        {/* Expertise */}
+      <section className="border-y border-slate-200">
+        <div className="mx-auto max-w-7xl px-5 py-20 sm:px-8 lg:px-10 lg:py-24">
+          <div className="max-w-2xl">
+            <p className="text-sm font-bold uppercase tracking-[0.2em] text-teal-700">
+              Areas of focus
+            </p>
+            <h2 className="mt-4 text-3xl font-bold tracking-tight text-slate-950 sm:text-4xl">
+              Where my interests meet my work
+            </h2>
+            <p className="mt-4 leading-7 text-slate-600">
+              Four connected areas shape my professional development and
+              the contributions I hope to make.
+            </p>
+          </div>
+
+          <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+            {expertise.map((item) => {
+              const Icon = item.icon;
+
+              return (
+                <article
+                  key={item.title}
+                  className="group rounded-2xl border border-slate-200 bg-slate-50 p-6 transition duration-300 hover:-translate-y-1 hover:border-teal-300 hover:bg-white hover:shadow-xl hover:shadow-slate-900/5"
+                >
+                  <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-teal-100 text-teal-800 transition group-hover:bg-teal-700 group-hover:text-white">
+                    <Icon size={23} />
+                  </div>
+                  <h3 className="mt-5 text-lg font-bold text-slate-950">
+                    {item.title}
+                  </h3>
+                  <p className="mt-3 text-sm leading-7 text-slate-600">
+                    {item.description}
+                  </p>
+                </article>
+              );
+            })}
+          </div>
+        </div>
+      </section>
+
 
       {/* Teaching background */}
       <section className="border-y border-slate-200 bg-white">
