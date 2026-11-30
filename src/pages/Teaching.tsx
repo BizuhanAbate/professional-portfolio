@@ -376,23 +376,23 @@ export default function Teaching() {
                     </ul>
                   </div>
 
-                  <a
+                  {/* <a
                     href="#teaching-resources"
                     className="mt-auto inline-flex items-center gap-2 pt-7 text-sm font-semibold text-teal-700 transition hover:text-teal-900"
                   >
                     Explore learning resources
                     <ArrowUpRight size={16} />
-                  </a>
+                  </a> */}
                 </article>
               );
             })}
           </div>
 
-          <p className="mt-4 text-xs leading-6 text-slate-500">
+          {/* <p className="mt-4 text-xs leading-6 text-slate-500">
             Course descriptions are starting points for customization. Update
             them to match your actual teaching assignments, institutional
             course titles, and approved course outlines.
-          </p>
+          </p> */}
         </div>
 
         {/* Lesson plans and resources */}
@@ -459,7 +459,7 @@ export default function Teaching() {
             })}
           </div>
 
-          <div className="mt-6 flex flex-col gap-4 rounded-2xl border border-dashed border-slate-300 bg-white/70 p-6 sm:flex-row sm:items-center sm:justify-between">
+          {/* <div className="mt-6 flex flex-col gap-4 rounded-2xl border border-dashed border-slate-300 bg-white/70 p-6 sm:flex-row sm:items-center sm:justify-between">
             <div>
               <p className="font-semibold text-slate-900">
                 Your teaching documents belong here
@@ -476,11 +476,11 @@ export default function Teaching() {
               View evidence areas
               <ArrowDown size={16} />
             </a>
-          </div>
+          </div> */}
         </div>
 
         {/* Assessment */}
-        <div id="teaching-assessment" className="scroll-mt-24 pt-24">
+        {/* <div id="teaching-assessment" className="scroll-mt-24 pt-24">
           <SectionTitle
             eyebrow="Assessment and feedback"
             title="Assess understanding, not just memorization."
@@ -571,10 +571,10 @@ export default function Teaching() {
               </table>
             </div>
           </div>
-        </div>
+        </div> */}
 
         {/* Evidence */}
-        <div id="teaching-evidence" className="scroll-mt-24 pt-24">
+        {/* <div id="teaching-evidence" className="scroll-mt-24 pt-24">
           <SectionTitle
             eyebrow="Evidence of teaching practice"
             title="Show the work behind the teaching."
@@ -637,7 +637,10 @@ export default function Teaching() {
               </a>
             </div>
           </div>
-        </div>
+        </div> */}
+
+
+
       </div>
     </section>
   );

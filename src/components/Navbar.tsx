@@ -6,7 +6,7 @@ import { Menu, X, ArrowUpRight } from "lucide-react";
 const navItems = [
   { label: "About", to: "/" },
   { label: "Teaching", to: "/teaching" },
-  { label: "Research", to: "/research" },
+  // { label: "Research", to: "/research" },
   { label: "Projects", to: "/projects" },
   { label: "Experience", to: "/experience" },
   { label: "Contact", to: "/contact" },

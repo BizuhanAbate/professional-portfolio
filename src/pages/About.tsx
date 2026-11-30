@@ -118,7 +118,7 @@ export default function About() {
 
             <div className="mt-8 flex flex-wrap gap-3">
               <Link
-                to="/research"
+                to="https://ieeexplore.ieee.org/abstract/document/11435348"
                 className="inline-flex items-center gap-2 rounded-xl bg-teal-700 px-5 py-3 font-semibold text-white shadow-sm transition hover:-translate-y-0.5 hover:bg-teal-800"
               >
                 Explore my research
