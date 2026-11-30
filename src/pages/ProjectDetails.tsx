@@ -44,9 +44,9 @@ export default function ProjectDetails() {
 
   const Icon = project.icon;
 
-  const nextProject = projects.find(
-    (item) => item.slug === project.nextProject
-  );
+  // const nextProject = projects.find(
+  //   (item) => item.slug === project.nextProject
+  // );
 
   return (
     <main className="min-h-screen bg-white">
