@@ -9,6 +9,7 @@ import Research from "./pages/Research";
 import Projects from "./pages/Projects";
 import Experience from "./pages/Experience";
 import Contact from "./pages/Contact";
+import ProjectDetails from "./pages/ProjectDetails";
 
 export default function App() {
   return (
@@ -21,6 +22,12 @@ export default function App() {
           <Route path="/projects" element={<Projects />} />
           <Route path="/experience" element={<Experience />} />
           <Route path="/contact" element={<Contact />} />
+
+
+
+         <Route  path="/projects/:slug"  element={<ProjectDetails />} />
+
+
         </Route>
       </Routes>
     </HashRouter>
