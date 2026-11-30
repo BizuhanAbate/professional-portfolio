@@ -60,7 +60,7 @@ const journey = [
     organization: "Addis Ababa University, Addis Ababa, Ethiopia",
     description:
       "Advanced my knowledge of AI and developed a research interest in fairness-aware cooperative multi-agent reinforcement learning.",
-    icon: BrainCircuit,
+    icon: GraduationCap,
   },
   {
     title: "Machine Learning Instruction",
@@ -241,28 +241,6 @@ export default function About() {
             </h2>
 
             <div className="mt-8 space-y-5">
-              <article className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
-                <div className="flex gap-4">
-                  <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-teal-50 text-teal-800">
-                    <BrainCircuit size={24} />
-                  </div>
-                  <div>
-                    <p className="text-sm font-semibold text-teal-700">
-                      Master of Science
-                    </p>
-                    <h3 className="mt-1 text-lg font-bold text-slate-950">
-                      Artificial Intelligence
-                    </h3>
-                    <p className="mt-1 text-slate-600">
-                      Addis Ababa University, Addis Ababa, Ethiopia
-                    </p>
-                    <p className="mt-3 text-sm leading-6 text-slate-500">
-                      Advanced study in AI, with research focused on fairness
-                      in cooperative multi-agent reinforcement learning.
-                    </p>
-                  </div>
-                </div>
-              </article>
 
               <article className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
                 <div className="flex gap-4">
@@ -286,6 +264,30 @@ export default function About() {
                   </div>
                 </div>
               </article>
+
+      <article className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
+                <div className="flex gap-4">
+                  <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-teal-50 text-teal-800">
+                    <GraduationCap size={24} />
+                  </div>
+                  <div>
+                    <p className="text-sm font-semibold text-teal-700">
+                      Master of Science
+                    </p>
+                    <h3 className="mt-1 text-lg font-bold text-slate-950">
+                      Artificial Intelligence
+                    </h3>
+                    <p className="mt-1 text-slate-600">
+                      Addis Ababa University, Addis Ababa, Ethiopia
+                    </p>
+                    <p className="mt-3 text-sm leading-6 text-slate-500">
+                      Advanced study in AI, with research focused on fairness
+                      in cooperative multi-agent reinforcement learning.
+                    </p>
+                  </div>
+                </div>
+              </article>
+
             </div>
           </div>
 
