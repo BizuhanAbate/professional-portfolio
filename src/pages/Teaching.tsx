@@ -1,13 +1,13 @@
 
 import {
-  ArrowDown,
-  ArrowUpRight,
+  // ArrowDown,
+  // ArrowUpRight,
   BookOpen,
   BrainCircuit,
   CheckCircle2,
-  ClipboardCheck,
   FileText,
-  GraduationCap,
+  // ClipboardCheck,
+  // GraduationCap,
   Lightbulb,
   Monitor,
   Network,
@@ -115,63 +115,63 @@ const courses = [
 ];
 
 
-const assessmentMethods = [
-  {
-    title: "Formative assessment",
-    description:
-      "Short quizzes, questioning, class exercises, and guided practice to identify misconceptions while learning is in progress.",
-    icon: Lightbulb,
-  },
-  {
-    title: "Practical assessment",
-    description:
-      "Demonstrations, configuration exercises, troubleshooting tasks, and other activities that assess applied understanding.",
-    icon: Monitor,
-  },
-  {
-    title: "Project-based assessment",
-    description:
-      "Individual or group assignments that evaluate problem-solving, collaboration, technical execution, and communication.",
-    icon: Users,
-  },
-  {
-    title: "Summative assessment",
-    description:
-      "Tests and examinations aligned with intended learning outcomes, using clear criteria to evaluate achievement.",
-    icon: ClipboardCheck,
-  },
-];
+// const assessmentMethods = [
+//   {
+//     title: "Formative assessment",
+//     description:
+//       "Short quizzes, questioning, class exercises, and guided practice to identify misconceptions while learning is in progress.",
+//     icon: Lightbulb,
+//   },
+//   {
+//     title: "Practical assessment",
+//     description:
+//       "Demonstrations, configuration exercises, troubleshooting tasks, and other activities that assess applied understanding.",
+//     icon: Monitor,
+//   },
+//   {
+//     title: "Project-based assessment",
+//     description:
+//       "Individual or group assignments that evaluate problem-solving, collaboration, technical execution, and communication.",
+//     icon: Users,
+//   },
+//   {
+//     title: "Summative assessment",
+//     description:
+//       "Tests and examinations aligned with intended learning outcomes, using clear criteria to evaluate achievement.",
+//     icon: ClipboardCheck,
+//   },
+// ];
 
-const evidenceItems = [
-  {
-    title: "Lesson plans",
-    description:
-      "Learning objectives, lesson sequences, activities, resources, and checks for understanding.",
-    type: "Planning",
-    icon: FileText,
-  },
-  {
-    title: "Teaching materials",
-    description:
-      "Lecture slides, handouts, practical guides, diagrams, and supplementary reading.",
-    type: "Learning resources",
-    icon: BookOpen,
-  },
-  {
-    title: "Assessment instruments",
-    description:
-      "Quizzes, examination questions, assignment instructions, and marking rubrics.",
-    type: "Assessment",
-    icon: ClipboardCheck,
-  },
-  {
-    title: "Teaching reflection",
-    description:
-      "Reflective notes on lesson effectiveness, student difficulties, and improvements for future delivery.",
-    type: "Professional reflection",
-    icon: GraduationCap,
-  },
-];
+// const evidenceItems = [
+//   {
+//     title: "Lesson plans",
+//     description:
+//       "Learning objectives, lesson sequences, activities, resources, and checks for understanding.",
+//     type: "Planning",
+//     icon: FileText,
+//   },
+//   {
+//     title: "Teaching materials",
+//     description:
+//       "Lecture slides, handouts, practical guides, diagrams, and supplementary reading.",
+//     type: "Learning resources",
+//     icon: BookOpen,
+//   },
+//   {
+//     title: "Assessment instruments",
+//     description:
+//       "Quizzes, examination questions, assignment instructions, and marking rubrics.",
+//     type: "Assessment",
+//     icon: ClipboardCheck,
+//   },
+//   {
+//     title: "Teaching reflection",
+//     description:
+//       "Reflective notes on lesson effectiveness, student difficulties, and improvements for future delivery.",
+//     type: "Professional reflection",
+//     icon: GraduationCap,
+//   },
+// ];
 
 function SectionLabel({ children }: { children: string }) {
   return (

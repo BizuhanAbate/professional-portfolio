@@ -5,7 +5,7 @@ import MainLayout from "./layouts/MainLayout";
 
 import About from "./pages/About";
 import Teaching from "./pages/Teaching";
-import Research from "./pages/Research";
+// import Research from "./pages/Research";
 import Projects from "./pages/Projects";
 import Experience from "./pages/Experience";
 import Contact from "./pages/Contact";
@@ -18,7 +18,7 @@ export default function App() {
         <Route element={<MainLayout />}>
           <Route path="/" element={<About />} />
           <Route path="/teaching" element={<Teaching />} />
-          <Route path="/research" element={<Research />} />
+          {/* <Route path="/research" element={<Research />} /> */}
           <Route path="/projects" element={<Projects />} />
           <Route path="/experience" element={<Experience />} />
           <Route path="/contact" element={<Contact />} />
