@@ -43,28 +43,28 @@ const expertise = [
 const journey = [
   {
     title: "B.Sc. in Computer Science and Technology",
-    organization: "Kotebe University of Education",
+    organization: "Kotebe University of Education, Addis Ababa, Ethiopia",
     description:
       "Built a foundation in programming, computing principles, software development, and information technology.",
     icon: GraduationCap,
   },
   {
     title: "University Teaching",
-    organization: "Kotebe University of Education",
+    organization: "Kotebe University of Education, Addis Ababa, Ethiopia",
     description:
       "Taught programming and computing courses, supporting students in developing practical technical skills.",
     icon: BookOpen,
   },
   {
     title: "M.Sc. in Artificial Intelligence",
-    organization: "Addis Ababa University",
+    organization: "Addis Ababa University, Addis Ababa, Ethiopia",
     description:
       "Advanced my knowledge of AI and developed a research interest in fairness-aware cooperative multi-agent reinforcement learning.",
     icon: BrainCircuit,
   },
   {
     title: "Machine Learning Instruction",
-    organization: "Addis Ababa University",
+    organization: "Addis Ababa University, Addis Ababa, Ethiopia",
     description:
       "Serving as a part-time Machine Learning instructor for students in the Software Engineering AI stream.",
     icon: Lightbulb,
@@ -295,7 +295,7 @@ export default function About() {
                       Artificial Intelligence
                     </h3>
                     <p className="mt-1 text-slate-600">
-                      Addis Ababa University
+                      Addis Ababa University, Addis Ababa, Ethiopia
                     </p>
                     <p className="mt-3 text-sm leading-6 text-slate-500">
                       Advanced study in AI, with research focused on fairness
@@ -318,7 +318,7 @@ export default function About() {
                       Computer Science and Technology
                     </h3>
                     <p className="mt-1 text-slate-600">
-                      Kotebe University of Education
+                      Kotebe University of Education, Addis Ababa, Ethiopia
                     </p>
                     <p className="mt-3 text-sm leading-6 text-slate-500">
                       Undergraduate foundation in computing, programming,

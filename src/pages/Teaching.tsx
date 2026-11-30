@@ -317,7 +317,8 @@ export default function Teaching() {
           <SectionTitle
             eyebrow="Courses and subject areas"
             title="What I teach and how I approach it."
-            description="Organize your teaching experience by course, with concise descriptions, key topics, learning outcomes, and links to actual course documents."
+            description=""
+            // description="Organize your teaching experience by course, with concise descriptions, key topics, learning outcomes, and links to actual course documents."
           />
 
           <div className="mt-9 grid gap-5 lg:grid-cols-3">
