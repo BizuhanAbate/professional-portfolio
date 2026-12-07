@@ -9,6 +9,7 @@ export default function MainLayout() {
       <main>
         <Outlet />
       </main>
+      {/* <oldFooter /> */}
       <Footer />
     </div>
   );
