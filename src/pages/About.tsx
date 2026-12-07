@@ -1,5 +1,6 @@
 
 import { Link } from "react-router-dom";
+import ProjectStartSection from "../components/sections/ProjectStartSection";
 import {
   ArrowDownRight,
   ArrowRight,
@@ -71,19 +72,19 @@ const journey = [
   },
 ];
 
-const courses = [
-  "Machine Learning",
-  "Fundamentals of Programming (Python)",
-  "Fundamentals of Programming (C++)",
-  "Emerging Technologies",
-  "Internet Programming",
-  "Computer Applications",
-];
+// const courses = [
+//   "Machine Learning",
+//   "Fundamentals of Programming (Python)",
+//   "Fundamentals of Programming (C++)",
+//   "Emerging Technologies",
+//   "Internet Programming",
+//   "Computer Applications",
+// ];
 
 export default function About() {
   return (
     <div className="overflow-hidden bg-slate-50 text-slate-800">
-      {/* Hero */}
+             {/* Hero */}
       <section className="relative border-b border-slate-200 bg-white">
         <div className="absolute -right-24 -top-24 h-80 w-80 rounded-full bg-teal-100/50 blur-3xl" />
         <div className="absolute -bottom-24 left-1/3 h-64 w-64 rounded-full bg-sky-100/50 blur-3xl" />
@@ -193,7 +194,7 @@ export default function About() {
       </section>
 
       {/* Personal introduction */}
-      <section className="mx-auto max-w-7xl px-5 py-20 sm:px-8 lg:px-10 lg:py-24">
+      {/* <section className="mx-auto max-w-7xl px-5 py-20 sm:px-8 lg:px-10 lg:py-24 bg-white">
         <div className="grid gap-10 lg:grid-cols-[0.75fr_1.25fr] lg:gap-20">
           <div>
             <p className="text-sm font-bold uppercase tracking-[0.2em] text-teal-700">
@@ -227,10 +228,10 @@ export default function About() {
             </p>
           </div>
         </div>
-      </section>
+      </section> */}
 
       {/* Education and journey */}
-      <section className="mx-auto max-w-7xl px-5 py-20 sm:px-8 lg:px-10 lg:py-24 bg-white">
+      <section className="mx-auto max-w-7xl px-5 py-20 sm:px-8 lg:px-10 lg:py-24 ">
         <div className="grid gap-14 lg:grid-cols-2 lg:gap-20">
           <div>
             <p className="text-sm font-bold uppercase tracking-[0.2em] text-teal-700">
@@ -331,8 +332,16 @@ export default function About() {
       </section>
 
         {/* Expertise */}
-      <section className="border-y border-slate-200">
-        <div className="mx-auto max-w-7xl px-5 py-20 sm:px-8 lg:px-10 lg:py-24">
+      {/* <section > */}
+      <section className="relative overflow-hidden bg-gradient-to-b from-[#F0F7F5] via-white to-[#F8FAFC]"> 
+
+  {/* <section className="relative overflow-hidden bg-[#f4f8f7] px-5 py-24 md:px-8 md:py-28"> */}
+
+  {/* Decorative background elements */}
+  <div className="pointer-events-none absolute -left-40 top-20 h-96 w-96 rounded-full bg-teal-100/50 blur-3xl" />
+  <div className="pointer-events-none absolute -right-40 top-80 h-96 w-96 rounded-full bg-emerald-100/40 blur-3xl" />
+
+        <div className="mx-auto max-w-7xl px-5 py-20 sm:px-8 lg:px-10 lg:py-10">
           <div className="max-w-2xl">
             <p className="text-sm font-bold uppercase tracking-[0.2em] text-teal-700">
               Areas of focus
@@ -373,7 +382,7 @@ export default function About() {
 
 
       {/* Teaching background */}
-      <section className="border-y border-slate-200 bg-white">
+      {/* <section className="border-y border-slate-200 bg-white">
         <div className="mx-auto max-w-7xl px-5 py-20 sm:px-8 lg:px-10 lg:py-24">
           <div className="grid items-start gap-10 lg:grid-cols-[0.8fr_1.2fr] lg:gap-20">
             <div>
@@ -410,7 +419,7 @@ export default function About() {
             </div>
           </div>
         </div>
-      </section>
+      </section> */}
 
       {/* Values */}
       <section className="mx-auto max-w-7xl px-5 py-20 sm:px-8 lg:px-10 lg:py-24">
@@ -443,8 +452,9 @@ export default function About() {
             </div>
           </div>
         </div>
-      </section>
+      </section>  
 
+ <ProjectStartSection />
       {/* Closing CTA */}
       {/* <section className="border-t border-slate-200 bg-white">
         <div className="mx-auto flex max-w-7xl flex-col gap-6 px-5 py-16 sm:px-8 md:flex-row md:items-center md:justify-between lg:px-10 lg:py-20">

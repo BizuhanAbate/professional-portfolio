@@ -1,67 +1,185 @@
 import {
-  ArrowUpRight,
   Mail,
-  MapPin,
-  MessageCircle,
-  Phone,
+  // ArrowUpRight,
+  // MapPin,
+  // MessageCircle,
+  // Phone,
+    Code2,
+  Layers3,
+  BrainCircuit,
+  Sparkles,
+  // Send,
 } from "lucide-react";
 
-import { FaGithub, FaLinkedinIn, FaTelegramPlane } from "react-icons/fa";
+import { FaGithub, FaLinkedinIn } from "react-icons/fa";
+import ProjectRequestForm from "../components/forms/ProjectRequestForm";
 
 const Contact = () => {
 const email = "bizuhan06@gmail.com";
-const phone = "+251 904 119 893";
-const phoneLink = "+251904119893";
-const whatsappNumber = "251904119893";
-const telegramUsername = "BizuhanAb";
+// const phone = "+251 904 119 893";
+// const phoneLink = "+251904119893";
+// const whatsappNumber = "251904119893";
+// const telegramUsername = "BizuhanAb";
 
-const contactItems = [
-  {
-    icon: Mail,
-    title: "Email",
-    description: "For academic, professional, and general inquiries.",
-    value: email,
-    action: "Send an email",
-    link: `mailto:${email}`,
-  },
-  {
-    icon: Phone,
-    title: "Phone",
-    description: "For direct communication and professional inquiries.",
-    value: phone,
-    action: "Call me",
-    link: `tel:${phoneLink}`,
-  },
-  {
-    icon: MessageCircle,
-    title: "WhatsApp",
-    description: "Reach out for a quick and convenient conversation.",
-    value: "Message me on WhatsApp",
-    action: "Start a conversation",
-    link: `https://wa.me/${whatsappNumber}`,
-  },
-  {
-    icon: FaTelegramPlane,
-    title: "Telegram",
-    description: "Connect with me directly on Telegram.",
-    value: `@${telegramUsername}`,
-    action: "Message me on Telegram",
-    link: `https://t.me/${telegramUsername}`,
-  },
-  {
-    icon: MapPin,
-    title: "Location",
-    description: "Based in Addis Ababa, Ethiopia.",
-    value: "Addis Ababa, Ethiopia",
-    action: "View location",
-    link: "https://www.google.com/maps/search/?api=1&query=Addis+Ababa+Ethiopia",
-  },
-];
+// const contactItems = [
+//   {
+//     icon: Mail,
+//     title: "Email",
+//     description: "For academic, professional, and general inquiries.",
+//     value: email,
+//     action: "Send an email",
+//     link: `mailto:${email}`,
+//   },
+//   {
+//     icon: Phone,
+//     title: "Phone",
+//     description: "For direct communication and professional inquiries.",
+//     value: phone,
+//     action: "Call me",
+//     link: `tel:${phoneLink}`,
+//   },
+//   {
+//     icon: MessageCircle,
+//     title: "WhatsApp",
+//     description: "Reach out for a quick and convenient conversation.",
+//     value: "Message me on WhatsApp",
+//     action: "Start a conversation",
+//     link: `https://wa.me/${whatsappNumber}`,
+//   },
+//   {
+//     icon: FaTelegramPlane,
+//     title: "Telegram",
+//     description: "Connect with me directly on Telegram.",
+//     value: `@${telegramUsername}`,
+//     action: "Message me on Telegram",
+//     link: `https://t.me/${telegramUsername}`,
+//   },
+//   {
+//     icon: MapPin,
+//     title: "Location",
+//     description: "Based in Addis Ababa, Ethiopia.",
+//     value: "Addis Ababa, Ethiopia",
+//     action: "View location",
+//     link: "https://www.google.com/maps/search/?api=1&query=Addis+Ababa+Ethiopia",
+//   },
+// ];
 
   return (
-    <main className="bg-white">
+    <main>
 
-{/* CONTACT INFORMATION */}
+{/* The Contact Form Section */}
+<section className="relative isolate overflow-hidden bg-gradient-to-br from-[#092F32] via-[#0D4142] to-[#092B35] px-6 py-20 sm:px-8 lg:py-28">
+
+  {/* Background decorative gradients */}
+  <div className="pointer-events-none absolute -left-40 top-10 -z-10 h-[450px] w-[450px] rounded-full bg-teal-500/10 blur-[120px]" />
+  <div className="pointer-events-none absolute -right-40 bottom-0 -z-10 h-[450px] w-[450px] rounded-full bg-cyan-500/10 blur-[130px]" />
+
+  <div className="mx-auto max-w-7xl">
+
+    {/* Equal two-column layout */}
+    <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-2 lg:gap-16">
+
+      {/* LEFT: Introduction */}
+      <div className="flex h-full items-center">
+        <div className="w-full max-w-xl">
+
+          <div className="mb-7 inline-flex items-center gap-2 rounded-full border border-teal-400/20 bg-teal-400/10 px-4 py-2">
+            <span className="h-2 w-2 animate-pulse rounded-full bg-teal-400" />
+            <span className="text-xs font-semibold tracking-wider text-teal-300">
+              LET'S CONNECT
+            </span>
+          </div>
+
+          <h2 className="text-4xl font-bold tracking-tight text-white sm:text-5xl lg:text-6xl">
+            Have an idea?
+            <span className="mt-2 block text-teal-400">
+              Let's make it happen.
+            </span>
+          </h2>
+
+          <p className="mt-6 max-w-xl text-base leading-8 text-slate-200 sm:text-lg">
+            Great things often begin with a simple conversation.
+            Whether you have a clear vision or just an idea,
+            let's explore what we can create together.
+          </p>
+
+          {/* Additional introduction */}
+          <div className="mt-10 space-y-6">
+
+            <div className="flex items-start gap-4">
+              <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border border-teal-400/20 bg-teal-400/10 text-teal-400">
+                <Code2 size={21} />
+              </div>
+              <div>
+                <h3 className="font-semibold text-white">
+                  Software Development
+                </h3>
+                <p className="mt-1 text-sm leading-6 text-slate-200">
+                  Websites, web applications and modern digital experiences.
+                </p>
+              </div>
+            </div>
+
+            <div className="flex items-start gap-4">
+              <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border border-teal-400/20 bg-teal-400/10 text-teal-400">
+                <Layers3 size={21} />
+              </div>
+              <div>
+                <h3 className="font-semibold text-white">
+                  Technology Solutions
+                </h3>
+                <p className="mt-1 text-sm leading-6 text-slate-200">
+                  Practical solutions that connect technology with real-world needs.
+                </p>
+              </div>
+            </div>
+
+            <div className="flex items-start gap-4">
+              <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border border-teal-400/20 bg-teal-400/10 text-teal-400">
+                <BrainCircuit size={21} />
+              </div>
+              <div>
+                <h3 className="font-semibold text-white">
+                  AI & Intelligent Systems
+                </h3>
+                <p className="mt-1 text-sm leading-6 text-slate-200">
+                  Machine learning, intelligent applications and data-driven ideas.
+                </p>
+              </div>
+            </div>
+
+          </div>
+
+          {/* Bottom message */}
+          <div className="mt-10 border-t border-white/10 pt-6">
+            <div className="flex items-center gap-3 text-sm text-slate-200">
+              <Sparkles size={18} className="text-teal-400" />
+              Every great project starts with a conversation.
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      {/* RIGHT: Project request form */}
+      <div className="relative flex h-full w-full items-center">
+
+        <div className="pointer-events-none absolute -inset-3 -z-10 rounded-[34px] bg-gradient-to-br from-teal-400/15 via-transparent to-cyan-400/10 blur-xl" />
+
+        <ProjectRequestForm
+          variant="light"
+          title="Let's discuss your idea"
+          description="Share a few details and let's explore what we can build."
+          buttonLabel="Send inquiry"
+          className="w-full rounded-[28px] p-7 sm:p-10"
+        />
+
+      </div>
+
+    </div>
+  </div>
+</section>
+
 <section className="relative overflow-hidden bg-gradient-to-b from-[#F0F7F5] via-white to-[#F8FAFC]"> 
 
   {/* <section className="relative overflow-hidden bg-[#f4f8f7] px-5 py-24 md:px-8 md:py-28"> */}
@@ -70,18 +188,10 @@ const contactItems = [
   <div className="pointer-events-none absolute -left-40 top-20 h-96 w-96 rounded-full bg-teal-100/50 blur-3xl" />
   <div className="pointer-events-none absolute -right-40 top-80 h-96 w-96 rounded-full bg-emerald-100/40 blur-3xl" />
 
-  <div className="relative mx-auto max-w-7xl px-5 py-24 sm:px-8 lg:px-10">
+  <div className="relative mx-auto max-w-7xl px-5 py-10 sm:px-8 lg:px-10">
 
     {/* INTRODUCTION */}
     <div className="mx-auto max-w-4xl ">
-
-      <div className="mb-7 inline-flex items-center gap-2 rounded-full border border-teal-200/70 bg-white/80 px-5 py-2 shadow-sm">
-        <span className="h-2 w-2 rounded-full bg-teal-600" />
-        <span className="text-xs font-bold uppercase tracking-[0.2em] text-teal-800">
-          A Connection Starts Here
-        </span>
-      </div>
-
       <h2 className="text-4xl font-bold leading-tight tracking-tight text-slate-950 sm:text-5xl lg:text-6xl">
         Good conversations  
         <span className="block bg-gradient-to-r from-teal-700 via-teal-600 to-emerald-500 bg-clip-text text-transparent">
@@ -89,12 +199,7 @@ const contactItems = [
         </span>
       </h2>
 
-      <p className="mx-auto mt-8 max-w-2xl text-base leading-8 text-slate-600 sm:text-lg">
-        Behind every meaningful collaboration is a conversation, an exchanged
-        idea, or simply the willingness to connect. Whether you are reaching
-        out with an opportunity, sharing a thought, exploring a research idea,
-        or just stopping by to say hello, I'd genuinely love to hear from you.
-      </p>
+    
 
       <p className="mt-5 text-lg font-medium italic text-teal-800 sm:text-xl">
         "Every connection is an opportunity to learn, grow, and create something meaningful."
@@ -107,96 +212,12 @@ const contactItems = [
       </div>
 
     </div>
-
-    {/* CONTACT METHODS */}
-    <div className="mt-20">
-
-      <div className="mb-10 text-center">
-        <p className="text-xs font-bold uppercase tracking-[0.2em] text-teal-700">
-          Find Your Way to Me
-        </p>
-
-        <h3 className="mt-3 text-2xl font-bold tracking-tight text-slate-950 sm:text-3xl">
-          Let's make that connection.
-        </h3>
-
-        <p className="mx-auto mt-3 max-w-xl text-sm leading-7 text-slate-500">
-          Choose whichever channel feels most convenient.
-          I'm always happy to connect and have a meaningful conversation.
-        </p>
-      </div>
-
-      <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-
-        {contactItems.map((item) => {
-          const Icon = item.icon;
-
-          return (
-            <a
-              key={item.title}
-              href={item.link}
-              target={
-                ["WhatsApp", "Telegram", "Location"].includes(item.title)
-                  ? "_blank"
-                  : undefined
-              }
-              rel={
-                ["WhatsApp", "Telegram", "Location"].includes(item.title)
-                  ? "noreferrer"
-                  : undefined
-              }
-              className="group relative flex min-h-[190px] flex-col overflow-hidden rounded-2xl border border-teal-100/80 bg-teal-50 p-7 shadow-sm shadow-teal-950/[0.02] transition-all duration-300 hover:-translate-y-2 hover:border-teal-300 hover:bg-white hover:shadow-xl hover:shadow-teal-900/10"
-            >
-
-              {/* Hover decoration */}
-              <div className="absolute -right-10 -top-10 h-28 w-28 rounded-full bg-teal-50 opacity-0 transition-all duration-500 group-hover:scale-150 group-hover:opacity-100" />
-
-              <div className="relative flex items-center justify-between">
-
-                <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-gradient-to-br from-teal-50 to-emerald-100 text-teal-800 transition-all duration-300 group-hover:from-teal-700 group-hover:to-emerald-600 group-hover:text-white">
-                  <Icon size={22} />
-                </div>
-
-                <ArrowUpRight
-                  size={19}
-                  className="text-slate-300 transition-all duration-300 group-hover:-translate-y-1 group-hover:translate-x-1 group-hover:text-teal-700"
-                />
-
-              </div>
-
-              <div className="relative mt-6">
-                <h4 className="text-lg font-bold text-slate-900 transition-colors group-hover:text-teal-800">
-                  {item.title}
-                </h4>
-
-                <p className="mt-2 text-sm leading-6 text-slate-500">
-                  {item.description}
-                </p>
-
-                <p className="mt-4 break-all text-sm font-semibold text-teal-700">
-                  {item.value}
-                </p>
-
-                <div className="mt-4 flex items-center gap-2 text-xs font-bold text-slate-400 transition-colors group-hover:text-teal-700">
-                  {item.action}
-                  <ArrowUpRight size={13} />
-                </div>
-              </div>
-
-            </a>
-          );
-        })}
-
-      </div>
-    </div>
-  </div>
-</section>
-
+        </div>
 {/* SOCIAL CONNECTIONS */}
       <section className="mx-auto max-w-7xl px-5 pb-20 sm:px-8 lg:px-10">
       {/* optional background color:
       bg-slate-950  */}
-       <div className="mt-20 relative overflow-hidden rounded-3xl bg-slate-900 px-7 py-12 shadow-xl shadow-teal-900/10 sm:px-12 lg:px-16 lg:py-14"> 
+       <div className=" relative overflow-hidden rounded-3xl bg-slate-900 px-7 py-12 shadow-xl shadow-teal-900/10 sm:px-12 lg:px-16 lg:py-14"> 
     {/* <div className="mt-20 overflow-hidden rounded-[2rem] bg-gradient-to-br from-[#103C3D] via-[#115E59] to-[#0F766E] px-7 py-12 text-center shadow-xl shadow-teal-900/10 sm:px-14 sm:py-16"> */}
           <div className="absolute -right-20 -top-32 h-72 w-72 rounded-full border border-teal-500/20" />
           <div className="absolute -right-8 -top-20 h-52 w-52 rounded-full border border-teal-500/20" />
@@ -251,6 +272,9 @@ const contactItems = [
           </div>
         </div>
       </section>
+
+</section>
+
     </main>
   );
 };
