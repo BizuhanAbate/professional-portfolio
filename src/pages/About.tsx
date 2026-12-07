@@ -422,14 +422,14 @@ export default function About() {
       </section> */}
 
       {/* Values */}
-      <section className="mx-auto max-w-7xl px-5 py-20 sm:px-8 lg:px-10 lg:py-24">
+      <section className="mx-auto max-w-7xl px-5 py-20 sm:px-8 lg:px-10 lg:py-10 mb-10">
         <div className="rounded-3xl bg-slate-900 p-8 text-white sm:p-12 lg:p-16">
           <div className="grid gap-10 lg:grid-cols-[1fr_0.8fr] lg:items-center">
             <div>
               <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-teal-500/15 text-teal-300">
                 <Target size={25} />
               </div>
-              <h2 className="mt-6 text-3xl font-bold tracking-tight sm:text-4xl">
+              <h2 className="text-3xl font-bold tracking-tight sm:text-4xl">
                 What keeps me moving forward
               </h2>
               <p className="mt-5 max-w-2xl leading-8 text-slate-300">
