@@ -56,7 +56,9 @@ export default function Navbar() {
 
         <Link
           to="/contact"
-          className="hidden items-center gap-2 rounded-xl bg-teal-700 px-4 py-2.5 text-sm font-semibold text-white transition hover:bg-teal-800 xl:inline-flex"
+
+          
+          className="hidden items-center gap-2 rounded-xl bg-teal-700 px-4 py-2.5 text-sm font-semibold text-white transition hover:-translate-y-2 hover:border-teal-300 hover:bg-teal-400 hover:shadow-xl hover:shadow-teal-900/10 xl:inline-flex"
         >
           Let's connect
           <ArrowUpRight size={16} />

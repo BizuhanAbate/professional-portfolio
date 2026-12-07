@@ -1,5 +1,13 @@
 
-import { ArrowUpRight, Mail } from "lucide-react";
+import {
+  ArrowUpRight,
+  BriefcaseBusiness,
+//   Github,
+//   Linkedin,
+//   Mail,
+//   Phone,
+} from "lucide-react";
+
 
 // import { Link } from "react-router-dom";
 
@@ -29,82 +37,169 @@ function LinkedInIcon() {
   );
 }
 
-export default function Footer() {
-  return (
-    <footer
-      id="contact"
-      className="scroll-mt-24 border-t border-slate-200 bg-white"
-      // className="scroll-mt-24 border-t border-slate-200 bg-slate-950"
-     
-    >
-      <div className="mx-auto max-w-7xl px-5 py-14 sm:px-8 lg:px-10">
-        <div className="grid gap-8 md:grid-cols-[1.3fr_0.7fr] md:items-end">
-          <div>
-            <p className="text-xs font-bold uppercase tracking-[0.18em] text-teal-700">
-              Let's connect
-            </p>
+const Footer = () => {
+  const currentYear = new Date().getFullYear();
 
-            <h2 className="mt-3 max-w-xl text-3xl font-bold tracking-tight text-slate-950 sm:text-4xl">
-              Good ideas grow through collaboration.
+  // Replace these placeholders with your preferred contact details.
+  const email = "bizuhan06@gmail.com";
+  // const phone = "+251 919 855 616";
+  const phoneLink = "+251919855616";
+
+  const socialLinks = [
+    {
+      label: "LinkedIn",
+      href: "https://linkedin.com/in/bizuhan06abate/",
+      icon: LinkedInIcon,
+    },
+    {
+      label: "GitHub",
+      href: "https://github.com/BizuhanAbate",
+      icon: GitHubIcon,
+    },
+  ];
+
+  return (
+    <footer className="bg-[#1c1c1f] text-white">
+      <div className="mx-auto max-w-6xl px-6">
+
+        {/* Project CTA */}
+        <section className="grid items-center gap-10 py-20 md:grid-cols-2 md:gap-14 lg:py-24">
+
+          <div className="max-w-lg">
+            <h2 className="text-4xl font-bold leading-[1.12] tracking-tight sm:text-5xl">
+              Have a project in
+              <br />
+              mind?
             </h2>
 
-            <p className="mt-4 max-w-xl text-sm leading-7 text-slate-600">
-              I welcome opportunities to collaborate on research, teaching,
-              software development, and meaningful technology projects.
+            <p className="mt-5 max-w-md text-base leading-7 text-[#bdbdc3]">
+              Tell me what you are building and I will come back with a
+              plan, a timeline and a quote.
             </p>
-
-            <a
-              href="mailto:bizuhan06@gmail.com"
-              className="mt-6 inline-flex items-center gap-2 rounded-xl bg-teal-700 px-5 py-3 text-sm font-semibold text-white transition hover:bg-teal-800"
-            >
-              Get in touch <ArrowUpRight size={16} />
-            </a>
           </div>
 
-          <div className="flex flex-wrap gap-3 md:justify-end">
+          <div className="flex flex-wrap items-center gap-3 md:justify-end">
+            {/* bg-[#ff887c] */}
             <a
-              href="https://github.com/BizuhanAbate"
-              target="_blank"
-              rel="noreferrer"
-              aria-label="GitHub profile"
-              className="flex h-12 w-12 items-center justify-center rounded-xl border border-slate-200 text-slate-600 transition hover:border-teal-200 hover:bg-teal-50 hover:text-teal-700"
+              href="/contact"
+              className="inline-flex min-h-[52px] items-center justify-center gap-2 rounded-full bg-teal-700 px-8 text-sm font-semibold text-white transition-all duration-300 hover:-translate-y-1 hover:bg-teal-500"
             >
-              <GitHubIcon />
+              <BriefcaseBusiness size={17} />
+              Contact me
+              <ArrowUpRight size={16} />
             </a>
 
             <a
-              href="https://www.linkedin.com/in/bizuhan06abate/"
-              target="_blank"
-              rel="noreferrer"
-              aria-label="LinkedIn profile"
-              className="flex h-12 w-12 items-center justify-center rounded-xl border border-slate-200 text-slate-600 transition hover:border-teal-200 hover:bg-teal-50 hover:text-teal-700"
+              href={`mailto:${email}`}
+              className="inline-flex min-h-[52px] items-center justify-center rounded-full border border-white/80 px-8 text-sm font-medium transition-all duration-300 hover:-translate-y-1 hover:bg-teal-500"
             >
-              <LinkedInIcon />
+              Email me
             </a>
 
             <a
-              href="mailto:bizuhan06@gmail.com"
-              aria-label="Send email"
-              className="flex h-12 w-12 items-center justify-center rounded-xl border border-slate-200 text-slate-600 transition hover:border-teal-200 hover:bg-teal-50 hover:text-teal-700"
+              href={`tel:${phoneLink}`}
+              className="inline-flex min-h-[52px] items-center justify-center rounded-full border border-white/80 px-8 text-sm font-medium transition-all duration-300 hover:-translate-y-1 hover:bg-teal-500"
             >
-              <Mail size={20} />
+              Call me
             </a>
           </div>
-        </div>
+        </section>
 
-        <div className="mt-12 flex flex-col gap-3 border-t border-slate-100 pt-6 text-xs text-slate-500 sm:flex-row sm:items-center sm:justify-between">
-          <p>
-            © {new Date().getFullYear()} Bizuhan Abate Tayu. All rights reserved.
+        {/* Divider */}
+        <div className="h-px w-full bg-white/10" />
+
+        {/* Footer information */}
+        <section className="grid gap-10 py-9 sm:grid-cols-2 lg:grid-cols-4 lg:gap-8">
+
+          {/* Identity */}
+          <div>
+            {/* <a href="/" className="group inline-flex items-center gap-2"> */}
+            <div className="group inline-flex items-center gap-2">
+              <span className="flex h-7 w-7 items-center justify-center rounded-full bg-white text-sm font-bold text-[#1c1c1f]">
+                BA
+              </span>
+              <span className="text-xl font-bold tracking-tight">
+                Bizuhan
+              </span>
+
+              </div>
+            {/* </a> */}
+
+            <p className="mt-3 max-w-[260px] text-sm leading-6 text-[#bdbdc3]">
+              Software Developer, AI Researcher and Lecturer.
+              Building meaningful digital solutions through technology.
+            </p>
+          </div>
+
+          {/* Contact */}
+          {/* <div>
+            <h3 className="mb-3 text-sm font-semibold">Contact</h3>
+
+            <div className="space-y-3 text-sm text-[#bdbdc3]">
+              <a
+                href={`tel:${phoneLink}`}
+                className="block transition-colors hover:text-[#ff887c]"
+              >
+                {phone}
+              </a>
+
+              <a
+                href={`mailto:${email}`}
+                className="block break-all transition-colors hover:text-[#ff887c]"
+              >
+                {email}
+              </a>
+            </div>
+          </div> */}
+
+          {/* Social links */}
+          <div>
+            <h3 className="mb-3 text-sm font-semibold">Find me on</h3>
+
+            <div className="flex items-center gap-2">
+              {socialLinks.map(({ label, href, icon: Icon }) => (
+                <a
+                  key={label}
+                  href={href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label={label}
+                  className="flex h-11 w-11 items-center justify-center rounded-full border border-white/15 text-white transition-all duration-300 hover:text-white hover:-translate-y-1 hover:bg-teal-500"
+            
+                >
+                  <Icon />
+                </a>
+              ))}
+            </div>
+          </div>
+
+          {/* Legal / additional links */}
+          <div className="flex flex-wrap items-start gap-x-6 gap-y-3 text-sm text-[#bdbdc3] lg:justify-end">
+            <a
+              href="/"
+              className="transition-colors hover:text-white"
+            >
+              Privacy Policy
+            </a>
+
+            <a
+              href="/"
+              className="transition-colors hover:text-white"
+            >
+              Terms of Service
+            </a>
+          </div>
+        </section>
+
+        {/* Copyright */}
+        <div className="pb-8 pt-7">
+          <p className="text-xs text-[#85858d]">
+            © {currentYear} Bizuhan Abate Tayu. All rights reserved.
           </p>
-
-          <a
-            href="/"
-            className="font-medium text-teal-700 hover:text-teal-900"
-          >
-            Back to top ↑
-          </a>
         </div>
       </div>
     </footer>
   );
-}
+};
+
+export default Footer;
