@@ -10,10 +10,12 @@ import Projects from "./pages/Projects";
 import Experience from "./pages/Experience";
 import Contact from "./pages/Contact";
 import ProjectDetails from "./pages/ProjectDetails";
+import ScrollToHash from "./components/ScrollToHash";
 
 export default function App() {
   return (
     <HashRouter>
+       <ScrollToHash />
       <Routes>
         <Route element={<MainLayout />}>
           <Route path="/" element={<About />} />
@@ -26,7 +28,7 @@ export default function App() {
 
 
          <Route  path="/projects/:slug"  element={<ProjectDetails />} />
-
+ 
 
         </Route>
       </Routes>

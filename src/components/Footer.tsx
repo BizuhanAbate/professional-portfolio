@@ -9,7 +9,7 @@ import {
 } from "lucide-react";
 
 
-// import { Link } from "react-router-dom";
+import { Link } from "react-router-dom";
 
 function GitHubIcon() {
   return (
@@ -81,14 +81,19 @@ const Footer = () => {
           <div className="flex flex-wrap items-center gap-3 md:justify-end">
             {/* bg-[#ff887c] */}
             {/* href="/contact" */}
-            <a
-              href="/about#experience"
+            {/* <a
+              href="/#project-start"
+              className="inline-flex min-h-[52px] items-center justify-center gap-2 rounded-full bg-teal-700 px-8 text-sm font-semibold text-white transition-all duration-300 hover:-translate-y-1 hover:bg-teal-500"
+            > */}
+
+            <Link to="/#project-start"
               className="inline-flex min-h-[52px] items-center justify-center gap-2 rounded-full bg-teal-700 px-8 text-sm font-semibold text-white transition-all duration-300 hover:-translate-y-1 hover:bg-teal-500"
             >
               <BriefcaseBusiness size={17} />
               Contact me
               <ArrowUpRight size={16} />
-            </a>
+            {/* </a> */}
+</Link>
 
             <a
               href={`mailto:${email}`}
