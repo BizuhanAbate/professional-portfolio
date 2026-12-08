@@ -80,8 +80,9 @@ const Footer = () => {
 
           <div className="flex flex-wrap items-center gap-3 md:justify-end">
             {/* bg-[#ff887c] */}
+            {/* href="/contact" */}
             <a
-              href="/contact"
+              href="/about#experience"
               className="inline-flex min-h-[52px] items-center justify-center gap-2 rounded-full bg-teal-700 px-8 text-sm font-semibold text-white transition-all duration-300 hover:-translate-y-1 hover:bg-teal-500"
             >
               <BriefcaseBusiness size={17} />
