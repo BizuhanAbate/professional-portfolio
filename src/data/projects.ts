@@ -164,6 +164,13 @@ export const projects = [
     publication: "",
   },
 
+  images: [
+    "images/projects/maternal-app/photo_1.jpg",
+    "images/projects/maternal-app/photo_2.jpg",
+    "images/projects/maternal-app/photo_3.jpg",
+    "images/projects/maternal-app/photo_4.jpg",
+  ],
+
   nextProject: "teamtrack",
 },
 
@@ -268,7 +275,11 @@ export const projects = [
       live: "",
       publication: "",
     },
-
+      images: [
+    "images/projects/teamTrack-web/photo_1.png",
+    "images/projects/teamTrack-web/photo_2.png",
+    "images/projects/teamTrack-web/photo_3.png",
+  ],
     nextProject: "leather-stock",
   },
 
@@ -411,6 +422,10 @@ export const projects = [
       publication: "",
     },
 
+      images: [
+    "images/projects/leatherStock-web/photo_1.jpg",
+  ],
+
     nextProject: "industrial-automation",
   },
 
@@ -489,7 +504,14 @@ export const projects = [
       publication: "",
     },
 
+      images: [
+    "images/projects/adaneTech-web/photo_1.png",
+    "images/projects/adaneTech-web/photo_2.png",
+    "images/projects/adaneTech-web/photo_3.png",
+    "images/projects/adaneTech-web/photo_4.png",
+  ],
     nextProject: "fairness-aware-learning",
+
   },
 
   {
@@ -518,8 +540,11 @@ export const projects = [
 
     technologies: [
       "Python",
-      "Multi-Agent Reinforcement Learning",
+      // "Multi-Agent Reinforcement Learning",
+      "RL",
       "PPO",
+      "MAS",
+      "scikit-learn",
       "Deep Learning",
       "PyTorch",
       "Fairness Evaluation",
@@ -585,6 +610,12 @@ export const projects = [
       live: "",
       publication: "https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=11435348",
     },
+
+      images: [
+    "images/projects/thesis-doc/photo_1.png",
+    "images/projects/thesis-doc/photo_2.png",
+    "images/projects/thesis-doc/photo_3.png",
+  ],
 
     nextProject: "healthcare-analytics",
   },

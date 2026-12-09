@@ -10,7 +10,7 @@ const benefits = [
 
 export default function ProjectStartSection() {
   return (
-    <section id="project-start" className="relative isolate overflow-hidden bg-teal-100/50 text-[#1c1c1f]">
+    <section className="relative isolate overflow-hidden bg-teal-100/50 text-[#1c1c1f]">
       {/* Decorative circles */}
       <div
         aria-hidden="true"
