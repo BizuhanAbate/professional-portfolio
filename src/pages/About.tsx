@@ -1,18 +1,27 @@
 
 import { Link } from "react-router-dom";
-import ProjectStartSection from "../components/sections/ProjectStartSection";
+// import ProjectStartSection from "../components/sections/ProjectStartSection";
 import {
-  ArrowDownRight,
+  // ArrowDownRight,
   ArrowRight,
   BookOpen,
   BrainCircuit,
+  Check,
   // BriefcaseBusiness,
   Code2,
   GraduationCap,
   Lightbulb,
   Mail,
-  Target,
+  // Target,
 } from "lucide-react";
+import ProjectRequestForm from "../components/forms/ProjectRequestForm";
+
+const benefits = [
+  "Websites, web applications and digital solutions",
+  "From planning and design to implementation",
+  "Software development and AI-powered solutions",
+];
+
 
 const expertise = [
   {
@@ -87,9 +96,9 @@ export default function About() {
              {/* Hero */}
       <section className="relative border-b border-slate-200 bg-white">
         <div className="absolute -right-24 -top-24 h-80 w-80 rounded-full bg-teal-100/50 blur-3xl" />
-        <div className="absolute -bottom-24 left-1/3 h-64 w-64 rounded-full bg-sky-100/50 blur-3xl" />
+        {/* <div className="absolute -bottom-24 left-1/3 h-64 w-64 rounded-full bg-sky-100/50 blur-3xl" /> */}
 
-        <div className="relative mx-auto grid max-w-7xl items-center gap-12 px-5 py-16 sm:px-8 sm:py-20 lg:grid-cols-[1.15fr_0.85fr] lg:gap-20 lg:px-10 lg:py-24">
+        <div className="relative mx-auto grid max-w-7xl items-center gap-12 px-5 py-16 sm:px-8 sm:py-20 lg:grid-cols-[1.15fr_0.85fr] lg:gap-20 lg:px-10 lg:py-14">
           <div>
             <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-teal-200 bg-teal-50 px-4 py-2 text-sm font-semibold text-teal-800">
               <span className="h-2 w-2 rounded-full bg-teal-600" />
@@ -333,14 +342,21 @@ export default function About() {
 
         {/* Expertise */}
       {/* <section > */}
-      <section className="relative overflow-hidden bg-gradient-to-b from-[#F0F7F5] via-white to-[#F8FAFC]"> 
+      {/* Decorative background elements */}
+      {/* <section className="relative overflow-hidden bg-gradient-to-b from-[#F0F7F5] via-white to-[#F8FAFC]"> 
 
-  {/* <section className="relative overflow-hidden bg-[#f4f8f7] px-5 py-24 md:px-8 md:py-28"> */}
-
-  {/* Decorative background elements */}
   <div className="pointer-events-none absolute -left-40 top-20 h-96 w-96 rounded-full bg-teal-100/50 blur-3xl" />
   <div className="pointer-events-none absolute -right-40 top-80 h-96 w-96 rounded-full bg-emerald-100/40 blur-3xl" />
 
+      */}
+     
+     
+      <section className="relative overflow-hidden bg-white">
+        <div className="absolute -left-24 -top-24 h-80 w-80 rounded-full bg-teal-100/50 blur-3xl" />
+        {/* <div className="absolute -bottom-24 left-1/3 h-64 w-64 rounded-full bg-sky-100/50 blur-3xl" /> */}
+
+     
+     
         <div className="mx-auto max-w-7xl px-5 py-20 sm:px-8 lg:px-10 lg:py-10">
           <div className="max-w-2xl">
             <p className="text-sm font-bold uppercase tracking-[0.2em] text-teal-700">
@@ -422,7 +438,7 @@ export default function About() {
       </section> */}
 
       {/* Values */}
-      <section className="mx-auto max-w-7xl px-5 py-20 sm:px-8 lg:px-10 lg:py-10 mb-10">
+      {/* <section className="mx-auto max-w-7xl px-5 py-20 sm:px-8 lg:px-10 lg:py-10 mb-10">
         <div className="rounded-3xl bg-slate-900 p-8 text-white sm:p-12 lg:p-16">
           <div className="grid gap-10 lg:grid-cols-[1fr_0.8fr] lg:items-center">
             <div>
@@ -452,9 +468,98 @@ export default function About() {
             </div>
           </div>
         </div>
-      </section>  
+      </section>   */}
 
- <ProjectStartSection />
+{/* #96bac1 */}
+    <section id="project-start" className="relative overflow-hidden bg-[#F8FAFC] px-6 py-10 sm:py-14">
+      {/* <div className="relative z-10 mx-auto max-w-4xl text-center"> */}
+<div className="mb-7 inline-flex items-center gap-2.5 rounded-full border border-[#C9DCEB] bg-white/80 px-4 py-2 shadow-sm">
+  <span className="relative flex h-2.5 w-2.5">
+    <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-50" />
+    <span className="relative inline-flex h-2.5 w-2.5 rounded-full bg-emerald-500" />
+  </span>
+
+  <span className="text-xs font-semibold tracking-wide text-[#49677F]">
+    Available for new projects
+  </span>
+</div>
+          {/* Equal two-column layout */}
+    <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-2 lg:gap-16">
+
+      {/* LEFT: Introduction */}
+
+      <div className="relative z-10 mx-auto max-w-4xl text-center"> 
+
+        {/* <p className="mb-4 text-sm font-semibold uppercase tracking-[0.25em] text-[#245b60]">
+          Let's Build Something Great
+        </p> */}
+
+        <h2 className="mb-6 font-serif text-4xl font-bold leading-tight tracking-tight text-[#102f35] sm:text-5xl lg:text-6xl">
+          Have a Project in Mind?
+          <br />
+          <span className="italic font-medium text-[#397e83]">
+            Let's Make It Happen.
+          </span>
+        </h2>
+
+
+            <p className="mx-auto mb-9 max-w-2xl text-base leading-relaxed text-[#34585d] sm:text-lg">
+            Tell me your name, how to reach you and what you need built.
+            I'll get back to you by email with next steps and a quote.
+          </p>
+
+          <ul className="mt-8 ml-28 space-y-4 justify-center text-center sm:text-center">
+            {benefits.map((benefit) => (
+              <li key={benefit} className="flex items-center gap-3">
+                <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-[#1c1c1f] text-white">
+                  <Check size={16} strokeWidth={2.5} />
+                </span>
+                <span className="text-sm font-medium sm:text-base">
+                  {benefit}
+                </span>
+              </li>
+            ))}
+          </ul>
+
+        {/* <p className="mx-auto mb-9 max-w-2xl text-base leading-relaxed text-[#34585d] sm:text-lg">
+          Let's turn your ideas into meaningful digital experiences.
+          I'm always excited to collaborate, create, and explore new opportunities.
+        </p>
+
+        <a
+          href="/contact"
+          className="group inline-flex items-center gap-3 rounded-full bg-[#123b40] px-9 py-4 text-sm font-semibold text-white shadow-lg transition-all duration-300 hover:-translate-y-1 hover:bg-[#1b555b] hover:shadow-xl"
+        >
+          Get in Touch
+          <ArrowRight
+            size={18}
+            className="transition-transform duration-300 group-hover:translate-x-1"
+          />
+        </a> */}
+
+</div>
+
+              {/* RIGHT: Project request form */}
+              <div className="relative flex h-full w-full items-center">
+        
+                <div className="pointer-events-none absolute -inset-3 -z-10 rounded-[34px] bg-gradient-to-br from-teal-400/15 via-transparent to-cyan-400/10 blur-xl" />
+        
+                <ProjectRequestForm
+                  variant="light"
+                  title="Let's discuss your idea"
+                  description="Share a few details and let's explore what we can build."
+                  buttonLabel="Send inquiry"
+                  className="w-full rounded-[28px] p-7 sm:p-10"
+                />
+        
+              </div>
+        
+            {/* </div> */}
+
+      </div>
+    </section>
+
+ {/* <ProjectStartSection /> */}
       {/* Closing CTA */}
       {/* <section className="border-t border-slate-200 bg-white">
         <div className="mx-auto flex max-w-7xl flex-col gap-6 px-5 py-16 sm:px-8 md:flex-row md:items-center md:justify-between lg:px-10 lg:py-20">
