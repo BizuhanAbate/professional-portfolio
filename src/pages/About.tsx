@@ -15,6 +15,7 @@ import {
   // Target,
 } from "lucide-react";
 import ProjectRequestForm from "../components/forms/ProjectRequestForm";
+import TechnologyMarquee from "../components/TechnologyMarquee";
 
 const benefits = [
   "Websites, web applications and digital solutions",
@@ -240,7 +241,7 @@ export default function About() {
       </section> */}
 
       {/* Education and journey */}
-      <section className="mx-auto max-w-7xl px-5 py-20 sm:px-8 lg:px-10 lg:py-24 ">
+      <section className="mx-auto max-w-7xl px-5 py-20 sm:px-8 lg:px-10 lg:py-16">
         <div className="grid gap-14 lg:grid-cols-2 lg:gap-20">
           <div>
             <p className="text-sm font-bold uppercase tracking-[0.2em] text-teal-700">
@@ -350,9 +351,9 @@ export default function About() {
 
       */}
      
-     
+     <TechnologyMarquee />
       <section className="relative overflow-hidden bg-white">
-        <div className="absolute -left-24 -top-24 h-80 w-80 rounded-full bg-teal-100/50 blur-3xl" />
+        <div className="absolute -right-24 -bottom-24 h-80 w-80 rounded-full bg-teal-100/50 blur-3xl" />
         {/* <div className="absolute -bottom-24 left-1/3 h-64 w-64 rounded-full bg-sky-100/50 blur-3xl" /> */}
 
      
@@ -471,6 +472,8 @@ export default function About() {
       </section>   */}
 
 {/* #96bac1 */}
+
+
     <section id="project-start" className="relative overflow-hidden bg-[#F8FAFC] px-6 py-10 sm:py-14">
       {/* <div className="relative z-10 mx-auto max-w-4xl text-center"> */}
 <div className="mb-7 inline-flex items-center gap-2.5 rounded-full border border-[#C9DCEB] bg-white/80 px-4 py-2 shadow-sm">
