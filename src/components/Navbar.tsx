@@ -33,11 +33,11 @@ export default function Navbar() {
           onClick={() => setMenuOpen(false)}
           className="flex shrink-0 items-center gap-3"
         >
-          <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-teal-700 text-lg font-bold text-white">
+          <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#14b8a6] text-lg font-bold text-black">
             B
           </span>
           <span className="text-sm font-bold tracking-tight text-slate-950 sm:text-base">
-            Bizuhan Abate Tayu
+            Bizuhan Abate 
           </span>
         </Link>
 
@@ -58,7 +58,7 @@ export default function Navbar() {
           to="/contact"
 
           
-          className="hidden items-center gap-2 rounded-xl bg-teal-700 px-4 py-2.5 text-sm font-semibold text-white transition hover:-translate-y-2 hover:border-teal-300 hover:bg-teal-400 hover:shadow-xl hover:shadow-teal-900/10 xl:inline-flex"
+          className="hidden items-center gap-2 rounded-xl bg-[#14b8a6] px-4 py-2.5 text-sm font-semibold text-black transition hover:-translate-y-2 hover:border-teal-300 hover:bg-teal-400 hover:shadow-xl hover:shadow-teal-900/10 xl:inline-flex"
         >
           Let's connect
           <ArrowUpRight size={16} />
